@@ -1,0 +1,11 @@
+package package1;
+
+public class Employee1ELC {
+
+	public static void main(String[] args) {
+		Employee1BLC e=new Employee1BLC ();
+
+
+	}
+
+}
